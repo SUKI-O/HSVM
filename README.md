@@ -36,9 +36,7 @@ For relevant experiments under section 3.1, see `Tree_2_Further_Investigation_up
 ## 2. Create and activate the environment
 For other experiments, please follow the instructions below to create a virtual environment and install dependencies.  
 
-Python 3.11 or newer is recommended; the commands below were tested with
-Python 3.12. Create a virtual environment inside `hsvm-relax` and install the
-dependencies:
+Create a virtual environment inside `hsvm-relax` as follows:
 
 ```bash
 python3 -m venv hsvm-relax/.venv
@@ -47,33 +45,11 @@ python -m pip install --upgrade pip setuptools wheel
 python -m pip install -r hsvm-relax/requirements.txt
 ```
 
-When returning to the project later, activate the environment from `HSVM` with:
-
-```bash
-source hsvm-relax/.venv/bin/activate
-```
-
-Use `deactivate` to leave the environment.
-
-On Windows PowerShell, activation is:
-
-```powershell
-hsvm-relax\.venv\Scripts\Activate.ps1
-```
-
 ## 3. Configure MOSEK
 
 The optimization models use MOSEK as the backend solver. This is a commercial optimization software. Installing `requirements.txt` installs the
-Python interface, but MOSEK also requires a valid license. Note that Academic users can
-request a free license from the
+Python interface, but MOSEK also requires a valid license. For more information, please visit the
 [MOSEK academic license page](https://www.mosek.com/products/academic-licenses/).
-
-Place the license in the location specified by MOSEK for your operating system
-(commonly `~/mosek/mosek.lic`) and verify the installation:
-
-```bash
-python -c "import mosek; print(mosek.Env().getversion())"
-```
 
 ## 4. Datasets and output directories
 
@@ -179,19 +155,6 @@ The Gaussian-specific parameters are:
 - `--dim`: intrinsic Gaussian dimension
 - `--K`: number of classes
 - `--scale`: Gaussian standard deviation
-
-### Robust SDP experiment
-
-```bash
-hsvm-relax/commands/run_experiment.sh train \
-  --data gaussian \
-  --models sdp_1,sdp_inf \
-  --seeds 1,2,3 \
-  --N 200 --dim 2 --K 3 --scale 0.7 \
-  --C 1 --rho 0.01 --multi-class ovo \
-  --model-dir hsvm-relax/model/gaussian_robust \
-  --result-dir hsvm-relax/result/gaussian_robust
-```
 
 ### Moment-order sweep
 
