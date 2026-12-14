@@ -31,7 +31,7 @@ HSVM/
     ├── config.toml
     └── requirements.txt
 ```
-For relevant experiments under section 3, see `Tree_2_Further_Investigation_updated.ipynb`. The notebook is self-contained and can be run in a Jupyter environment. It generates visualizations and charts for the Tree 2 synthetic dataset from the Sheng Yang GitHub repository and contains the experiments for investigating the performance of PGD, SDP relaxation, and Sparse Moments Methods on the Tree 2 synthetic data set from the Sheng Yang github repository. Just Run all cells in the notebook and the visualizations and charts will output. 
+For relevant experiments under section 3.1, see `Tree_2_Further_Investigation_updated.ipynb`. The notebook is self-contained and can be run in a Jupyter environment. It generates visualizations and charts for the Tree 2 synthetic dataset from the Sheng Yang GitHub repository and contains the experiments for investigating the performance of PGD, SDP relaxation, and Sparse Moments Methods on the Tree 2 synthetic data set from the Sheng Yang github repository. Just Run all cells in the notebook and the visualizations and charts will output. 
 
 ## 2. Create and activate the environment
 For other experiments, please follow the instructions below to create a virtual environment and install dependencies.  
