@@ -1,10 +1,13 @@
 # data files
 # *.npz
-
+*.pdf
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
+
+# experimental files
+./tree_cifer10_submission/*
 
 # C extensions
 *.so
