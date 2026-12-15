@@ -1,8 +1,6 @@
 # Hyperbolic SVM Relaxation
 
-This repository contains the implementation of Euclidean, projected-gradient
-(GD), semidefinite (SDP), and moment-relaxation classifiers for hyperbolic
-support vector machines as described in the
+This repository contains the experiments with Euclidean, projected-gradient descent(GD), semidefinite (SDP), and moment-relaxation classifiers for hyperbolic support vector machines as described in the
 [Yang et al. (2025)](https://pehlevan.seas.harvard.edu/sites/g/files/omnuum6471/files/2025-04/Yang_etal_TMLR_2025.pdf). The experiment code is located in `hsvm-relax/`.
 
 For methodological details, see the
